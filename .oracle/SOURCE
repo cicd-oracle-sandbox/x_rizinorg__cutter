@@ -1,0 +1,4 @@
+upstream: https://github.com/rizinorg/cutter
+commit: 742442d64a9d941a157e22e984bd1c94c26cd2ce
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
